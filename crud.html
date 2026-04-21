@@ -1,0 +1,102 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="crud.css">
+
+</head>
+<body>
+    <div id="crud">
+        <div class="head"><h2>crud</h2>
+        <p>urun girişleri sistemi</p>
+        
+        </div>
+
+
+
+
+
+        <div id="inputs">
+          <input type="text" id="ad" placeholder="urunu ad" >
+          <div class="fiatlar">
+             <input onkeyup=" fiatHesabi()" type="number" name="" id="fiat" placeholder="fiat">
+             <input onkeyup=" fiatHesabi()" type="number" name="" id="vergi" placeholder="vergi">
+             <input onkeyup=" fiatHesabi()" type="number" name="" id="reklam" placeholder="reklam">
+             <input onkeyup=" fiatHesabi()" type="number" name="" id="indirim" placeholder="indirim">
+ 
+             <small id="total"></small>
+            </div>
+             <input type="number" id="sayi" placeholder="adet">
+             <input type="text" name="" placeholder="katagori" id="katagori">
+             <button id="subment">KaydEt</button>
+         
+            
+
+
+        </div>
+
+
+
+
+
+
+
+        <div id="outputs">
+<div class="aramaBlock">
+    <input onkeyup="searchData(this.value)" type="text" id="ara" placeholder="Ara">
+    <div class="btnAra">
+<button onclick="getSearchMood(this.id)" id="btAra">Isim ile Ara</title></button>
+<button onclick="getSearchMood(this.id)" id="btKatagori">katagori ile Ara</button>
+
+    </div>
+</div>
+
+<div id="deleteAll">
+ 
+</div>
+<table>
+    <tr>
+        <th>numara</th>
+        <th>isim</th>
+        <th>fiatlar</th>
+        <th>yazı</th>
+        <th>reklam</th>
+        <th>indirim</th>
+        <th>katagori</th>
+        <th>toplam</th>
+        <th>guncele</th>
+        <th>sill</th>
+
+    </tr>
+    <tbody id="tbody">
+   
+    </tbody>
+</table>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="crud.js"></script>
+</body>
+
+</html>
